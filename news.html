@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Latest news, project reports, and environmental updates from GreenField NGO.">
+    <title>News & Updates — GreenField NGO</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌿</text></svg>">
+</head>
+
+<body>
+
+    <nav class="navbar scrolled" aria-label="Main navigation">
+        <div class="container">
+            <a href="index.html" class="nav-logo" style="color:var(--clr-primary-dark)"><span
+                    class="nav-logo-icon">🌿</span> GreenField</a>
+            <div class="nav-links" id="navLinks">
+                <a href="index.html">Home</a><a href="about.html">About</a><a href="programs.html">Programs</a><a
+                    href="projects.html">Projects</a><a href="impact.html">Impact</a><a href="news.html"
+                    class="active">News</a><a href="get-involved.html">Get Involved</a><a
+                    href="partners.html">Partners</a><a href="testimonials.html">Testimonials</a><a
+                    href="resources.html">Resources</a><a href="contact.html">Contact</a>
+            </div>
+            <div class="nav-donate"><a href="donate.html" class="btn btn-gold btn-sm">Donate 💚</a></div>
+            <button class="nav-toggle" id="navToggle"
+                aria-label="Toggle menu"><span></span><span></span><span></span></button>
+        </div>
+    </nav>
+
+    <section class="page-hero">
+        <div class="container">
+            <div class="breadcrumb"><a href="index.html">Home</a><span class="separator">/</span><span>News &
+                    Updates</span></div>
+            <h1>News & Updates</h1>
+            <p>Stay informed about our latest projects, research, events, and environmental news.</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <!-- Filter Tabs -->
+            <div class="filter-tabs">
+                <button class="filter-tab active" data-filter="all">All</button>
+                <button class="filter-tab" data-filter="news">Latest News</button>
+                <button class="filter-tab" data-filter="reports">Project Reports</button>
+                <button class="filter-tab" data-filter="research">Research</button>
+                <button class="filter-tab" data-filter="events">Events</button>
+            </div>
+
+            <!-- Blog Cards -->
+            <div class="grid-3">
+                <div class="card blog-card reveal" data-category="news">
+                    <div class="card-img"><img src="images/river-restoration.png" alt="River restoration"></div>
+                    <div class="card-body">
+                        <div class="card-meta"><span class="card-tag">Latest News</span><span class="card-date">March 5,
+                                2026</span></div>
+                        <h3 class="card-title">River Restoration Project Reaches Major Milestone</h3>
+                        <p class="card-text">Our Save Our Rivers campaign has successfully restored 50km of riverbank,
+                            with water quality improving by 60% in restored sections.</p>
+                        <a href="#" class="card-link">Read Full Article →</a>
+                    </div>
+                </div>
+
+                <div class="card blog-card reveal" data-category="events">
+                    <div class="card-img"><img src="images/afforestation.png" alt="Tree plantation"></div>
+                    <div class="card-body">
+                        <div class="card-meta"><span class="card-tag">Event</span><span class="card-date">February 20,
+                                2026</span></div>
+                        <h3 class="card-title">Annual Green Marathon 2026 — Registration Open</h3>
+                        <p class="card-text">Join thousands of runners in our annual fundraising marathon. All proceeds
+                            go toward our afforestation campaigns across 12 states.</p>
+                        <a href="#" class="card-link">Register Now →</a>
+                    </div>
+                </div>
+
+                <div class="card blog-card reveal" data-category="reports">
+                    <div class="card-img"><img src="images/sustainable-agriculture.png" alt="Agriculture training">
+                    </div>
+                    <div class="card-body">
+                        <div class="card-meta"><span class="card-tag">Project Report</span><span
+                                class="card-date">January 15, 2026</span></div>
+                        <h3 class="card-title">Sustainable Agriculture Program: 2025 Annual Report</h3>
+                        <p class="card-text">A comprehensive review of our farming training program showing 40% yield
+                            improvement among participating farmers.</p>
+                        <a href="#" class="card-link">Read Report →</a>
+                    </div>
+                </div>
+
+                <div class="card blog-card reveal" data-category="research">
+                    <div class="card-img"><img src="images/education-program.png" alt="Research workshop"></div>
+                    <div class="card-body">
+                        <div class="card-meta"><span class="card-tag">Research</span><span class="card-date">December
+                                10, 2025</span></div>
+                        <h3 class="card-title">Study: Impact of Eco-Clubs on Youth Environmental Awareness</h3>
+                        <p class="card-text">Our published research shows that students in eco-clubs demonstrate 3x
+                            higher environmental awareness and 2x more likely to adopt sustainable practices.</p>
+                        <a href="#" class="card-link">Read Study →</a>
+                    </div>
+                </div>
+
+                <div class="card blog-card reveal" data-category="news">
+                    <div class="card-img"><img src="images/clean-water.png" alt="Clean water"></div>
+                    <div class="card-body">
+                        <div class="card-meta"><span class="card-tag">Latest News</span><span class="card-date">November
+                                25, 2025</span></div>
+                        <h3 class="card-title">GreenField Wins National Environmental Excellence Award</h3>
+                        <p class="card-text">We are honored to receive the prestigious National Environmental Excellence
+                            Award for our community-led conservation programs.</p>
+                        <a href="#" class="card-link">Read More →</a>
+                    </div>
+                </div>
+
+                <div class="card blog-card reveal" data-category="events">
+                    <div class="card-img"><img src="images/hero-banner.png" alt="World Environment Day"></div>
+                    <div class="card-body">
+                        <div class="card-meta"><span class="card-tag">Event</span><span class="card-date">October 8,
+                                2025</span></div>
+                        <h3 class="card-title">World Environment Day: 5,000 Trees Planted in a Single Day</h3>
+                        <p class="card-text">In partnership with 15 corporate partners, we achieved the incredible feat
+                            of planting 5,000 trees across 5 cities in a single day.</p>
+                        <a href="#" class="card-link">See Highlights →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand"><a href="index.html" class="nav-logo"
+                        style="color:#fff;font-size:1.5rem;"><span class="nav-logo-icon">🌿</span> GreenField NGO</a>
+                    <p>Empowering communities through environmental education, sustainable solutions, and conservation
+                        initiatives.</p>
+                    <div class="footer-social"><a href="#">📘</a><a href="#">🐦</a><a href="#">📸</a><a
+                            href="#">💼</a><a href="#">🎬</a></div>
+                </div>
+                <div>
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="programs.html">Programs</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                        <li><a href="impact.html">Our Impact</a></li>
+                        <li><a href="get-involved.html">Get Involved</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Programs</h4>
+                    <ul class="footer-links">
+                        <li><a href="programs.html">Afforestation</a></li>
+                        <li><a href="programs.html">Clean Water</a></li>
+                        <li><a href="programs.html">Agriculture</a></li>
+                        <li><a href="programs.html">Education</a></li>
+                        <li><a href="donate.html">Donate</a></li>
+                    </ul>
+                </div>
+                <div class="footer-newsletter">
+                    <h4>Stay Connected</h4>
+                    <p>Subscribe for updates.</p>
+                    <form class="newsletter-form" onsubmit="event.preventDefault();alert('Thank you!');"><input
+                            type="email" placeholder="Your email" required aria-label="Email"><button
+                            type="submit">Subscribe</button></form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 GreenField NGO. All rights reserved.</p>
+                <div class="footer-bottom-links"><a href="#">Privacy Policy</a><a href="#">Terms of Service</a></div>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

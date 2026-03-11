@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Join GreenField NGO as a volunteer, intern, or community ambassador. Make a difference for the environment.">
+    <title>Get Involved — GreenField NGO</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌿</text></svg>">
+</head>
+
+<body>
+
+    <nav class="navbar scrolled" aria-label="Main navigation">
+        <div class="container">
+            <a href="index.html" class="nav-logo" style="color:var(--clr-primary-dark)"><span
+                    class="nav-logo-icon">🌿</span> GreenField</a>
+            <div class="nav-links" id="navLinks">
+                <a href="index.html">Home</a><a href="about.html">About</a><a href="programs.html">Programs</a><a
+                    href="projects.html">Projects</a><a href="impact.html">Impact</a><a href="news.html">News</a><a
+                    href="get-involved.html" class="active">Get Involved</a><a href="partners.html">Partners</a><a
+                    href="testimonials.html">Testimonials</a><a href="resources.html">Resources</a><a
+                    href="contact.html">Contact</a>
+            </div>
+            <div class="nav-donate"><a href="donate.html" class="btn btn-gold btn-sm">Donate 💚</a></div>
+            <button class="nav-toggle" id="navToggle"
+                aria-label="Toggle menu"><span></span><span></span><span></span></button>
+        </div>
+    </nav>
+
+    <section class="page-hero">
+        <div class="container">
+            <div class="breadcrumb"><a href="index.html">Home</a><span class="separator">/</span><span>Get
+                    Involved</span></div>
+            <h1>Get Involved</h1>
+            <p>Choose how you'd like to contribute — every role makes a meaningful difference for our planet and
+                communities.</p>
+        </div>
+    </section>
+
+    <!-- Volunteer Options -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-label">Volunteer Opportunities</span>
+                <h2 class="section-title">Find Your Role</h2>
+                <p class="section-subtitle">Whether on the ground or from your laptop, there's a way for everyone to
+                    contribute.</p>
+            </div>
+
+            <div class="grid-2">
+                <div class="volunteer-card reveal">
+                    <div class="volunteer-icon">🌿</div>
+                    <h4>Field Volunteer</h4>
+                    <p>Join our on-ground teams for tree planting, river cleanup, community outreach, and construction
+                        projects. Perfect for those who love getting their hands dirty for a cause.</p>
+                    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px;">
+                        <span class="card-tag">Weekends</span><span class="card-tag">Outdoor</span><span
+                            class="card-tag">Team-based</span>
+                    </div>
+                    <a href="#apply" class="btn btn-primary btn-sm">Apply Now →</a>
+                </div>
+
+                <div class="volunteer-card reveal">
+                    <div class="volunteer-icon">💻</div>
+                    <h4>Digital Volunteer</h4>
+                    <p>Support our mission remotely through social media management, content creation, data analysis,
+                        graphic design, or web development. Contribute from anywhere in the world.</p>
+                    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px;">
+                        <span class="card-tag">Remote</span><span class="card-tag">Flexible</span><span
+                            class="card-tag">Skills-based</span>
+                    </div>
+                    <a href="#apply" class="btn btn-primary btn-sm">Apply Now →</a>
+                </div>
+
+                <div class="volunteer-card reveal">
+                    <div class="volunteer-icon">🎓</div>
+                    <h4>Internship Programs</h4>
+                    <p>Gain hands-on experience in environmental management, nonprofit operations, community
+                        development, or communications through our structured 3-6 month internship programs.</p>
+                    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px;">
+                        <span class="card-tag">3-6 Months</span><span class="card-tag">Certificate</span><span
+                            class="card-tag">Mentored</span>
+                    </div>
+                    <a href="#apply" class="btn btn-primary btn-sm">Apply Now →</a>
+                </div>
+
+                <div class="volunteer-card reveal">
+                    <div class="volunteer-icon">🌍</div>
+                    <h4>Community Ambassador</h4>
+                    <p>Become a GreenField ambassador in your locality. Organize local events, spread environmental
+                        awareness, and build a network of eco-conscious individuals in your community.</p>
+                    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px;">
+                        <span class="card-tag">Leadership</span><span class="card-tag">Local Impact</span><span
+                            class="card-tag">Networking</span>
+                    </div>
+                    <a href="#apply" class="btn btn-primary btn-sm">Apply Now →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Application Form -->
+    <section class="section section-alt" id="apply">
+        <div class="container">
+            <div class="grid-2" style="gap:60px;align-items:start;">
+                <div class="reveal">
+                    <span class="section-label">Apply Now</span>
+                    <h2 class="section-title" style="text-align:left;">Volunteer Application</h2>
+                    <p style="color:var(--clr-text-light);margin-bottom:32px;">Fill out the form below and our volunteer
+                        coordination team will get in touch within 48 hours. We welcome people of all backgrounds and
+                        skill levels.</p>
+                    <ul class="impact-list">
+                        <li>No experience required — we provide training</li>
+                        <li>Flexible schedules for students and professionals</li>
+                        <li>Certificate of volunteering provided</li>
+                        <li>Travel and accommodation support for field roles</li>
+                        <li>Be part of a passionate, like-minded community</li>
+                    </ul>
+                </div>
+                <div class="card reveal" style="padding:36px;">
+                    <form id="volunteer-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="vol-name">Full Name *</label>
+                                <input type="text" id="vol-name" class="form-control" placeholder="Your full name"
+                                    required>
+                            </div>
+                            <div class="form-group">
+                                <label for="vol-email">Email Address *</label>
+                                <input type="email" id="vol-email" class="form-control" placeholder="email@example.com"
+                                    required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="vol-phone">Phone Number</label>
+                                <input type="tel" id="vol-phone" class="form-control" placeholder="+91 XXXXX XXXXX">
+                            </div>
+                            <div class="form-group">
+                                <label for="vol-type">Volunteer Type *</label>
+                                <select id="vol-type" class="form-control" required>
+                                    <option value="">Select volunteer type</option>
+                                    <option value="field">Field Volunteer</option>
+                                    <option value="digital">Digital Volunteer</option>
+                                    <option value="intern">Internship</option>
+                                    <option value="ambassador">Community Ambassador</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="vol-skills">Skills & Experience</label>
+                            <input type="text" id="vol-skills" class="form-control"
+                                placeholder="e.g., Photography, Gardening, Web Design">
+                        </div>
+                        <div class="form-group">
+                            <label for="vol-message">Why do you want to volunteer? *</label>
+                            <textarea id="vol-message" class="form-control"
+                                placeholder="Tell us about your motivation..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-lg"
+                            style="width:100%;justify-content:center;">Submit Application 🌱</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand"><a href="index.html" class="nav-logo"
+                        style="color:#fff;font-size:1.5rem;"><span class="nav-logo-icon">🌿</span> GreenField NGO</a>
+                    <p>Empowering communities through environmental education, sustainable solutions, and conservation
+                        initiatives.</p>
+                    <div class="footer-social"><a href="#">📘</a><a href="#">🐦</a><a href="#">📸</a><a
+                            href="#">💼</a><a href="#">🎬</a></div>
+                </div>
+                <div>
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="programs.html">Programs</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                        <li><a href="impact.html">Our Impact</a></li>
+                        <li><a href="get-involved.html">Get Involved</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Programs</h4>
+                    <ul class="footer-links">
+                        <li><a href="programs.html">Afforestation</a></li>
+                        <li><a href="programs.html">Clean Water</a></li>
+                        <li><a href="programs.html">Agriculture</a></li>
+                        <li><a href="programs.html">Education</a></li>
+                        <li><a href="donate.html">Donate</a></li>
+                    </ul>
+                </div>
+                <div class="footer-newsletter">
+                    <h4>Stay Connected</h4>
+                    <p>Subscribe for updates.</p>
+                    <form class="newsletter-form" onsubmit="event.preventDefault();alert('Thank you!');"><input
+                            type="email" placeholder="Your email" required aria-label="Email"><button
+                            type="submit">Subscribe</button></form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 GreenField NGO. All rights reserved.</p>
+                <div class="footer-bottom-links"><a href="#">Privacy Policy</a><a href="#">Terms of Service</a></div>
+            </div>
+        </div>
+    </footer>
+    <script src="supabase.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
